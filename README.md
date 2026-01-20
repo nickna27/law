@@ -24,5 +24,5 @@ Chatbot này là một **trợ lý luật pháp thông minh**, được xây d�
   - `python-dotenv`
 
 Cài đặt thư viện:
-```bash
 pip install -r requirements.txt
+
